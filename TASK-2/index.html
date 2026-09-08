@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Web Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Stopwatch</h1>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </header>
+
+        <main class="main">
+            <div class="stopwatch-display">
+                <div class="time-display" id="timeDisplay">00:00:00.00</div>
+                
+                <div class="time-labels">
+                    <span class="label-item">Hours</span>
+                    <span class="label-item">Minutes</span>
+                    <span class="label-item">Seconds</span>
+                    <span class="label-item">Milliseconds</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-primary" id="startBtn">Start</button>
+                <button class="btn btn-secondary" id="stopBtn" disabled>Stop</button>
+                <button class="btn btn-tertiary" id="resetBtn">Reset</button>
+                <button class="btn btn-accent" id="lapBtn" disabled>Lap</button>
+            </div>
+
+            <div class="lap-section">
+                <h2 class="lap-title">Lap Times</h2>
+                <div class="lap-list" id="lapList">
+                    <div class="no-laps">No laps recorded</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
